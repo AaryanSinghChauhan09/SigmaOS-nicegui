@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nicegui-maintenance
-description: Maintain SigmaOS-nicegui (system): NiceGUI web-based Python UI framework integration for SigmaOS
+description: "Maintain SigmaOS-nicegui (system): NiceGUI web-based Python UI framework integration for SigmaOS"
 ---
 
 # SigmaOS-nicegui Maintenance & Parity Skill
