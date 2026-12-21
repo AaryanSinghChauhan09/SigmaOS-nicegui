@@ -4,7 +4,7 @@ NiceGUI web-based Python UI framework integration for SigmaOS
 
 ## Overview
 
-`SigmaOS-nicegui` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nicegui` — NiceGUI web-based Python UI framework integration for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
